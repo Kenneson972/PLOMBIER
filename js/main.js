@@ -336,7 +336,7 @@ function validateField(field) {
   if (field.required && (isCheckbox ? !field.checked : !value)) {
     message = isCheckbox ? 'Vous devez accepter l\'utilisation de vos données pour être recontacté.' : 'Ce champ est requis.';
   } else if (field.type === 'tel' && value && !isValidPhone(value)) {
-    message = 'Numéro de téléphone invalide (ex: 06 00 00 00 00).';
+    message = 'Numéro invalide (ex: 0696 00 00 00 ou +596 696 00 00 00).';
   } else if (field.type === 'email' && value && !isValidEmail(value)) {
     message = 'Adresse email invalide.';
   }
@@ -376,7 +376,9 @@ function clearError(field, errorEl) {
  */
 function isValidPhone(value) {
   const cleaned = value.replace(/[\s\-\.]/g, '');
-  return /^(\+33|0033|0)[1-9]\d{8}$/.test(cleaned);
+  // Martinique : +596 696 xx xx xx ou 0696 xx xx xx
+  const c = value.replace(/[\s\-\.\+]/g, '');
+  return /^596696\d{6}$/.test(c) || /^0596696\d{6}$/.test(c) || /^0696\d{6}$/.test(c);
 }
 
 /**
@@ -588,7 +590,7 @@ function validateUrgencyField(field) {
   if (field.required && (isCheckbox ? !field.checked : !value)) {
     message = isCheckbox ? 'Vous devez accepter l\'utilisation de vos données.' : 'Ce champ est requis.';
   } else if (field.type === 'tel' && value && !isValidPhone(value)) {
-    message = 'Numéro invalide (ex: 06 00 00 00 00).';
+    message = 'Numéro invalide (ex: 0696 00 00 00).';
   }
 
   if (message) {
