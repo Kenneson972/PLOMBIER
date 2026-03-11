@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+  <meta name="description" content="Votre Entreprise — Plombier d'urgence disponible 24h/24. Intervention en 30 min. Devis gratuit." />
+  <meta name="theme-color" content="#1A73E8" />
+  <title>Votre Entreprise — Plombier d'urgence 24h/24 | Intervention rapide</title>
+
+  <!-- Canonical (à remplacer par l'URL réelle en production) -->
+  <link rel="canonical" href="https://votre-domaine.fr/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://votre-domaine.fr/" />
+  <meta property="og:title" content="Votre Entreprise — Plombier d'urgence 24h/24 | Intervention rapide" />
+  <meta property="og:description" content="Plombier d'urgence disponible 24h/24. Intervention en 30 min. Devis gratuit. Fuite, débouchage, chauffe-eau, installation." />
+  <meta property="og:image" content="https://votre-domaine.fr/assets/images/hero.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="fr_FR" />
+
+  <!-- Preconnect Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Preload image LCP (hero) pour performance -->
+  <link rel="preload" as="image" href="assets/images/hero.png" />
+
+  <!-- Polices : chargement non-bloquant (Client Builder) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" /></noscript>
+
+  <!-- Favicon emoji -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>" />
+
+  <!-- Schema.org JSON-LD — LocalBusiness (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Votre Entreprise",
+    "description": "Plombier d'urgence disponible 24h/24. Intervention en 30 min. Devis gratuit.",
+    "url": "https://votre-domaine.fr",
+    "telephone": "+33600000000",
+    "email": "contact@proplomb.fr",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 Rue des Artisans",
+      "addressLocality": "Paris",
+      "postalCode": "75001",
+      "addressCountry": "FR"
+    },
+    "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" },
+    "priceRange": "€€",
+    "image": "https://votre-domaine.fr/assets/images/hero.png"
+  }
+  </script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER STICKY
+  ============================================================ -->
+  <header class="header" id="header" role="banner">
+    <div class="container header__inner">
+
+      <!-- Logo -->
+      <a href="#accueil" class="header__logo" aria-label="Votre Entreprise — Retour à l'accueil">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">Votre <span class="logo-accent">Logo</span></span>
+      </a>
+
+      <!-- Navigation desktop -->
+      <nav class="header__nav" id="nav-menu" role="navigation" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a href="#accueil" class="nav__link">Accueil</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#pourquoi-nous" class="nav__link">Pourquoi nous</a></li>
+          <li><a href="#zones" class="nav__link">Zones</a></li>
+          <li><a href="#avis" class="nav__link">Avis</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <a href="tel:+33600000000" class="btn btn--cta nav__cta" aria-label="Appeler Votre Entreprise maintenant">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Appeler maintenant
+        </a>
+      </nav>
+
+      <!-- Bouton hamburger mobile -->
+      <button class="header__hamburger" id="hamburger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section class="hero" id="accueil" aria-label="Section principale">
+      <div class="hero__bg" aria-hidden="true">
+        <img
+          src="assets/images/hero.png"
+          alt="Technicien plombier professionnel en intervention"
+          class="hero__bg-img"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
+          width="1920"
+          height="1080"
+        />
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__content" data-animate="fade">
+        <h1 class="hero__title">
+          Plombier d'urgence disponible 24h/24 —<br />
+          <span class="hero__title-accent">Intervention en 30 min</span>
+        </h1>
+        <p class="hero__subtitle">
+          Fuite d'eau, débouchage, chauffe-eau, installation... Nos artisans certifiés interviennent rapidement chez vous.
+        </p>
+
+        <!-- Badges de réassurance -->
+        <ul class="hero__badges" role="list" aria-label="Points forts">
+          <li class="hero__badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Devis gratuit</li>
+          <li class="hero__badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Disponible 24h/24</li>
+          <li class="hero__badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Artisans certifiés</li>
+          <li class="hero__badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Intervention rapide</li>
+        </ul>
+
+        <!-- CTAs principaux -->
+        <div class="hero__ctas">
+          <a href="tel:+33600000000" class="btn btn--orange btn--large" aria-label="Appeler Votre Entreprise au 06 00 00 00 00">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Appeler maintenant
+          </a>
+          <a href="https://wa.me/33600000000?text=Bonjour%2C%20j%27ai%20besoin%20d%27un%20plombier%20en%20urgence." class="btn btn--whatsapp btn--large" target="_blank" rel="noopener noreferrer" aria-label="Contacter Votre Entreprise sur WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Message WhatsApp
+          </a>
+          <button class="btn btn--urgency btn--large" id="open-urgency-modal" aria-label="Ouvrir le formulaire d'intervention d'urgence">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            Demande d'intervention
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BARRE DE RÉASSURANCE
+    ============================================================ -->
+    <section class="reassurance" aria-label="Nos garanties" id="reassurance">
+      <div class="container reassurance__grid">
+
+        <div class="reassurance__item" data-animate="fade">
+          <div class="reassurance__icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+              <polyline points="12 6 12 12 16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="reassurance__text">
+            <strong class="reassurance__value" data-counter="24" data-suffix="h/7j">24h/7j</strong>
+            <span class="reassurance__label">Disponibilité totale</span>
+          </div>
+        </div>
+
+        <div class="reassurance__item" data-animate="fade">
+          <div class="reassurance__icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 15l-3-3 3-3 3 3z" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="reassurance__text">
+            <strong class="reassurance__value" data-counter="10" data-prefix="+" data-suffix=" ans">+10 ans</strong>
+            <span class="reassurance__label">D'expérience</span>
+          </div>
+        </div>
+
+        <div class="reassurance__item" data-animate="fade">
+          <div class="reassurance__icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="reassurance__text">
+            <strong class="reassurance__value" data-counter="49" data-display="4.9" data-suffix="/5">4.9/5</strong>
+            <span class="reassurance__label">De satisfaction client</span>
+          </div>
+        </div>
+
+        <div class="reassurance__item" data-animate="fade">
+          <div class="reassurance__icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="reassurance__text">
+            <strong class="reassurance__value">Garantie</strong>
+            <span class="reassurance__label">Décennale</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         NOS SERVICES
+    ============================================================ -->
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header" data-animate="fade">
+          <span class="section-tag">Ce que nous faisons</span>
+          <h2 class="section-title" id="services-title">Nos Services</h2>
+          <p class="section-subtitle">Des professionnels qualifiés pour tous vos besoins de plomberie</p>
+        </div>
+
+        <div class="services__grid">
+
+          <article class="service-card" data-animate="fade">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a8 8 0 0 1-8-8c0-4.56 6.11-11.1 7.47-12.56a.72.72 0 0 1 1.06 0C13.89 2.9 20 9.44 20 14a8 8 0 0 1-8 8z"/></svg>
+            </div>
+            <h3 class="service-card__title">Dépannage urgent</h3>
+            <p class="service-card__desc">Fuite d'eau, canalisation bouchée, intervention en urgence 24h/24 par nos experts.</p>
+            <a href="#contact" class="service-card__link" aria-label="En savoir plus sur le dépannage urgent">En savoir plus <span aria-hidden="true">›</span></a>
+          </article>
+
+          <article class="service-card" data-animate="fade">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h13a4 4 0 0 1 0 8H3"/><path d="M3 9V5"/><path d="M3 17v4"/></svg>
+            </div>
+            <h3 class="service-card__title">Débouchage</h3>
+            <p class="service-card__desc">Débouchage de WC, douche, lavabo, évier et tuyaux. Intervention rapide et efficace.</p>
+            <a href="#contact" class="service-card__link" aria-label="En savoir plus sur le débouchage">En savoir plus <span aria-hidden="true">›</span></a>
+          </article>
+
+          <article class="service-card" data-animate="fade">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
+            </div>
+            <h3 class="service-card__title">Chauffe-eau / Chaudière</h3>
+            <p class="service-card__desc">Installation, remplacement et entretien de votre chauffe-eau ou chaudière. Toutes marques.</p>
+            <a href="#contact" class="service-card__link" aria-label="En savoir plus sur le chauffe-eau et la chaudière">En savoir plus <span aria-hidden="true">›</span></a>
+          </article>
+
+          <article class="service-card" data-animate="fade">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h12"/><circle cx="19" cy="18" r="2"/><path d="M19 16V8"/></svg>
+            </div>
+            <h3 class="service-card__title">Rénovation sanitaire</h3>
+            <p class="service-card__desc">Remplacement de baignoire, douche, WC, lavabo et robinetterie. Design et fonctionnel.</p>
+            <a href="#contact" class="service-card__link" aria-label="En savoir plus sur la rénovation sanitaire">En savoir plus <span aria-hidden="true">›</span></a>
+          </article>
+
+          <article class="service-card" data-animate="fade">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><path d="M11 7v4M9 11h4"/></svg>
+            </div>
+            <h3 class="service-card__title">Détection de fuites</h3>
+            <p class="service-card__desc">Recherche de fuites cachées sans destruction grâce à nos équipements de détection avancés.</p>
+            <a href="#contact" class="service-card__link" aria-label="En savoir plus sur la détection de fuites">En savoir plus <span aria-hidden="true">›</span></a>
+          </article>
+
+          <article class="service-card" data-animate="fade">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3 class="service-card__title">Travaux d'installation</h3>
+            <p class="service-card__desc">Plomberie neuve, raccordement, mise aux normes. Construction neuve ou rénovation.</p>
+            <a href="#contact" class="service-card__link" aria-label="En savoir plus sur les travaux d'installation">En savoir plus <span aria-hidden="true">›</span></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         POURQUOI NOUS CHOISIR ?
+    ============================================================ -->
+    <section class="why-us section section--gray" id="pourquoi-nous" aria-labelledby="why-title">
+      <div class="container why-us__inner">
+
+        <div class="why-us__content" data-animate="fade">
+          <span class="section-tag">Notre engagement</span>
+          <h2 class="section-title" id="why-title">Pourquoi nous choisir ?</h2>
+          <p class="section-subtitle">Depuis plus de 10 ans, nous intervenons avec professionnalisme, transparence et réactivité.</p>
+
+          <ul class="why-us__list" role="list">
+            <li class="why-us__item">
+              <div class="why-us__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Intervention rapide</strong>
+                <p>Nos équipes arrivent chez vous en moins de 30 minutes en zone urbaine.</p>
+              </div>
+            </li>
+            <li class="why-us__item">
+              <div class="why-us__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Techniciens certifiés</strong>
+                <p>Tous nos artisans sont formés, certifiés et régulièrement mis à jour sur les nouvelles normes.</p>
+              </div>
+            </li>
+            <li class="why-us__item">
+              <div class="why-us__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <line x1="12" y1="1" x2="12" y2="23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Devis transparent</strong>
+                <p>Vous recevez un devis clair et détaillé avant toute intervention, sans surprise sur la facture finale.</p>
+              </div>
+            </li>
+            <li class="why-us__item">
+              <div class="why-us__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Large zone de couverture</strong>
+                <p>Nous intervenons dans toute la région et ses communes environnantes, 7j/7.</p>
+              </div>
+            </li>
+          </ul>
+
+          <a href="#contact" class="btn btn--primary">Demander un devis gratuit</a>
+        </div>
+
+        <div class="why-us__image" data-animate="fade">
+          <img
+            src="assets/images/expert.png"
+            alt="Notre expert plombier certifié"
+            class="why-us__img"
+            loading="lazy"
+            decoding="async"
+            width="600"
+            height="500"
+          />
+          <div class="why-us__badge-float" aria-hidden="true">
+            <span class="float-badge__number" data-counter="200" data-prefix="+" data-suffix="">+200</span>
+            <span class="float-badge__label">avis 5 étoiles</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROCESSUS EN 3 ÉTAPES
+    ============================================================ -->
+    <section class="process section section--blue" id="processus" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-header" data-animate="fade">
+          <h2 class="section-title section-title--white" id="process-title">Comment ça marche ?</h2>
+          <p class="section-subtitle section-subtitle--white">Trois étapes simples pour résoudre votre problème de plomberie</p>
+        </div>
+
+        <div class="process__steps">
+
+          <div class="process__step" data-animate="fade">
+            <div class="process__number" aria-hidden="true">1</div>
+            <div class="process__connector process__connector--right" aria-hidden="true"></div>
+            <h3 class="process__title">Vous nous appelez</h3>
+            <p class="process__desc">Décrivez votre problème, nous évaluons l'urgence et mobilisons le technicien le plus proche.</p>
+          </div>
+
+          <div class="process__step" data-animate="fade">
+            <div class="process__number" aria-hidden="true">2</div>
+            <div class="process__connector process__connector--right" aria-hidden="true"></div>
+            <h3 class="process__title">Nous intervenons</h3>
+            <p class="process__desc">Un technicien qualifié arrive chez vous rapidement avec tout le matériel nécessaire.</p>
+          </div>
+
+          <div class="process__step" data-animate="fade">
+            <div class="process__number" aria-hidden="true">3</div>
+            <h3 class="process__title">Problème résolu</h3>
+            <p class="process__desc">Devis transparent, intervention propre et soignée, garantie sur tous les travaux réalisés.</p>
+          </div>
+
+        </div>
+
+        <div class="process__cta" data-animate="fade">
+          <a href="tel:+33600000000" class="btn btn--orange btn--large" aria-label="Appeler Votre Entreprise maintenant">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Appeler maintenant
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ZONES D'INTERVENTION
+    ============================================================ -->
+    <section class="zones section" id="zones" aria-labelledby="zones-title">
+      <div class="container">
+        <div class="section-header" data-animate="fade">
+          <span class="section-tag">Notre couverture</span>
+          <h2 class="section-title" id="zones-title">Zones d'intervention</h2>
+          <p class="section-subtitle">Nous couvrons toute la région et ses environs</p>
+        </div>
+
+        <div class="zones__chips" role="list" aria-label="Villes couvertes" data-animate="fade">
+          <span class="zone-chip" role="listitem">Paris</span>
+          <span class="zone-chip" role="listitem">Lyon</span>
+          <span class="zone-chip" role="listitem">Marseille</span>
+          <span class="zone-chip" role="listitem">Bordeaux</span>
+          <span class="zone-chip" role="listitem">Nantes</span>
+          <span class="zone-chip" role="listitem">Toulouse</span>
+          <span class="zone-chip" role="listitem">Lille</span>
+          <span class="zone-chip" role="listitem">Strasbourg</span>
+          <span class="zone-chip" role="listitem">Nice</span>
+          <span class="zone-chip" role="listitem">Montpellier</span>
+          <span class="zone-chip" role="listitem">Rennes</span>
+          <span class="zone-chip" role="listitem">Grenoble</span>
+          <span class="zone-chip" role="listitem">Metz</span>
+          <span class="zone-chip" role="listitem">Brest</span>
+          <span class="zone-chip" role="listitem">Dijon</span>
+          <span class="zone-chip" role="listitem">Reims</span>
+          <span class="zone-chip" role="listitem">Angers</span>
+          <span class="zone-chip" role="listitem">Limoges</span>
+          <span class="zone-chip" role="listitem">Clermont-Ferrand</span>
+          <span class="zone-chip" role="listitem">Tours</span>
+        </div>
+
+        <p class="zones__note" data-animate="fade">
+          Vous ne trouvez pas votre ville ?
+          <a href="#contact" class="zones__note-link">Contactez-nous !</a>
+          Nous étudions chaque demande.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         AVIS CLIENTS
+    ============================================================ -->
+    <section class="reviews section section--gray" id="avis" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-header" data-animate="fade">
+          <span class="section-tag">Témoignages</span>
+          <h2 class="section-title" id="reviews-title">Ce que disent nos clients</h2>
+          <div class="reviews__global-badge" aria-label="Note globale : 4.9 sur 5 basée sur plus de 200 avis">
+            <span class="stars" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+            <strong>4.9/5</strong>
+            <span>basé sur +200 avis</span>
+          </div>
+        </div>
+
+        <div class="reviews__grid">
+
+          <article class="review-card" data-animate="fade">
+            <div class="review-card__header">
+              <div class="review-card__avatar" aria-hidden="true">JP</div>
+              <div>
+                <strong class="review-card__name">Jean-Pierre M.</strong>
+                <div class="review-card__stars" aria-label="5 étoiles sur 5"><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+              </div>
+            </div>
+            <blockquote class="review-card__text">
+              "Intervention ultra-rapide pour une fuite d'eau. Technicien très professionnel, propre et efficace. Je recommande vivement !"
+            </blockquote>
+            <time class="review-card__date" datetime="2024-11-15">Novembre 2024</time>
+          </article>
+
+          <article class="review-card" data-animate="fade">
+            <div class="review-card__header">
+              <div class="review-card__avatar review-card__avatar--orange" aria-hidden="true">ML</div>
+              <div>
+                <strong class="review-card__name">Marie L.</strong>
+                <div class="review-card__stars" aria-label="5 étoiles sur 5"><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+              </div>
+            </div>
+            <blockquote class="review-card__text">
+              "Excellent service, devis clair et honnête. Mon chauffe-eau a été remplacé en 2h chrono. Merci !"
+            </blockquote>
+            <time class="review-card__date" datetime="2024-12-02">Décembre 2024</time>
+          </article>
+
+          <article class="review-card" data-animate="fade">
+            <div class="review-card__header">
+              <div class="review-card__avatar review-card__avatar--green" aria-hidden="true">TR</div>
+              <div>
+                <strong class="review-card__name">Thomas R.</strong>
+                <div class="review-card__stars" aria-label="5 étoiles sur 5"><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#F4A01C" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+              </div>
+            </div>
+            <blockquote class="review-card__text">
+              "Appel le dimanche soir pour une canalisation bouchée. Arrivée en 25 minutes. Problème résolu. Parfait !"
+            </blockquote>
+            <time class="review-card__date" datetime="2025-01-08">Janvier 2025</time>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION URGENCE / CTA FINALE
+    ============================================================ -->
+    <section class="urgency" aria-label="Appel à l'action urgence">
+      <div class="container urgency__inner" data-animate="fade">
+        <div class="urgency__icon" aria-hidden="true">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        </div>
+        <h2 class="urgency__title">Une urgence plomberie ? Appelez-nous maintenant !</h2>
+        <p class="urgency__subtitle">Disponibles 24h/24 et 7j/7, nos techniciens sont prêts à intervenir où que vous soyez.</p>
+        <div class="urgency__ctas">
+          <a href="tel:+33600000000" class="btn btn--white btn--large" aria-label="Appeler Votre Entreprise au 06 00 00 00 00">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            06 00 00 00 00
+          </a>
+          <a href="#contact" class="btn btn--outline-white btn--large">
+            Demander un devis gratuit
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FORMULAIRE DE CONTACT
+    ============================================================ -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__inner">
+
+        <div class="contact__info" data-animate="fade">
+          <span class="section-tag">Nous contacter</span>
+          <h2 class="section-title" id="contact-title">Demandez votre devis gratuit</h2>
+          <p class="section-subtitle">Remplissez le formulaire et nous vous rappelons dans les plus brefs délais.</p>
+
+          <ul class="contact__details" role="list">
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div>
+                <strong>Téléphone</strong>
+                <a href="tel:+33600000000">06 00 00 00 00</a>
+              </div>
+            </li>
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:contact@proplomb.fr">contact@proplomb.fr</a>
+              </div>
+            </li>
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div>
+                <strong>Adresse</strong>
+                <span>12 Rue des Artisans, 75001 Paris</span>
+              </div>
+            </li>
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+              <div>
+                <strong>Horaires</strong>
+                <span>Lun–Dim, 24h/24 — 7j/7</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact__form-wrap" data-animate="fade">
+          <form class="contact-form" id="contact-form" novalidate aria-label="Formulaire de contact">
+
+            <div class="form-group">
+              <label for="nom" class="form-label">Nom complet <span class="required" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="nom"
+                name="nom"
+                class="form-input"
+                placeholder="Jean Dupont"
+                required
+                autocomplete="name"
+                aria-required="true"
+                aria-describedby="nom-error"
+              />
+              <span class="form-error" id="nom-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="telephone" class="form-label">Téléphone <span class="required" aria-hidden="true">*</span></label>
+              <input
+                type="tel"
+                id="telephone"
+                name="telephone"
+                class="form-input"
+                placeholder="06 00 00 00 00"
+                required
+                autocomplete="tel"
+                pattern="[0-9\s\+\-\.]{10,}"
+                aria-required="true"
+                aria-describedby="telephone-error"
+              />
+              <span class="form-error" id="telephone-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email <span class="optional">(optionnel)</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="jean@exemple.fr"
+                autocomplete="email"
+                aria-describedby="email-error"
+              />
+              <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="probleme" class="form-label">Type de problème <span class="required" aria-hidden="true">*</span></label>
+              <select id="probleme" name="probleme" class="form-select" required aria-required="true">
+                <option value="">-- Sélectionnez --</option>
+                <option value="fuite">Fuite d'eau</option>
+                <option value="debouchage">Débouchage</option>
+                <option value="chauffe-eau">Chauffe-eau / Chaudière</option>
+                <option value="installation">Installation / Travaux</option>
+                <option value="detection">Détection de fuite</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+
+            <div class="form-group form-group--full">
+              <label for="message" class="form-label">Description du problème <span class="required" aria-hidden="true">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-textarea"
+                rows="4"
+                placeholder="Décrivez votre problème en quelques mots..."
+                required
+                aria-required="true"
+                aria-describedby="message-error"
+              ></textarea>
+              <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group form-group--full">
+              <label class="form-label form-label--checkbox">
+                <input type="checkbox" id="rgpd" name="rgpd" required aria-required="true" aria-describedby="rgpd-error" />
+                <span>J'accepte que mes données soient utilisées pour me recontacter dans le cadre de ma demande. <a href="#" class="footer__link">Mentions légales</a> et politique de confidentialité.</span>
+              </label>
+              <span class="form-error" id="rgpd-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group form-group--full">
+              <button type="submit" class="btn btn--orange btn--large btn--full" aria-label="Envoyer ma demande de devis">
+                Envoyer ma demande
+              </button>
+            </div>
+
+            <!-- Message de succès -->
+            <div class="form-success" id="form-success" role="status" aria-live="polite" aria-hidden="true">
+              <div class="form-success__icon" aria-hidden="true"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+              <strong>Demande envoyée avec succès !</strong>
+              <p>Nous vous rappelons dans les plus brefs délais. Merci de votre confiance !</p>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+
+      <!-- Colonne 1 : Logo + description + réseaux -->
+      <div class="footer__col">
+        <a href="#accueil" class="footer__logo" aria-label="Votre Entreprise — Retour à l'accueil">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Votre <span>Logo</span>
+        </a>
+        <p class="footer__desc">Votre expert plomberie de confiance. Disponibles 24h/24, 7j/7 pour tous vos besoins en plomberie, dépannage et installation.</p>
+        <div class="footer__social" role="list" aria-label="Réseaux sociaux">
+          <a href="#" class="footer__social-link" aria-label="Votre Entreprise sur Facebook" role="listitem">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Votre Entreprise sur Instagram" role="listitem">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Votre Entreprise sur Google Maps" role="listitem">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+              <line x1="2" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Colonne 2 : Liens rapides -->
+      <nav class="footer__col" aria-label="Liens rapides">
+        <h3 class="footer__heading">Liens rapides</h3>
+        <ul class="footer__links" role="list">
+          <li><a href="#accueil" class="footer__link">Accueil</a></li>
+          <li><a href="#services" class="footer__link">Nos services</a></li>
+          <li><a href="#pourquoi-nous" class="footer__link">Pourquoi nous</a></li>
+          <li><a href="#zones" class="footer__link">Zones d'intervention</a></li>
+          <li><a href="#avis" class="footer__link">Avis clients</a></li>
+          <li><a href="#contact" class="footer__link">Contact</a></li>
+          <li><a href="#" class="footer__link">Mentions légales</a></li>
+        </ul>
+      </nav>
+
+      <!-- Colonne 3 : Coordonnées -->
+      <address class="footer__col footer__address">
+        <h3 class="footer__heading">Nous contacter</h3>
+        <ul class="footer__contact-list" role="list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+33600000000" aria-label="Appeler Votre Entreprise">06 00 00 00 00</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <a href="mailto:contact@proplomb.fr">contact@proplomb.fr</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>12 Rue des Artisans, 75001 Paris</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>24h/24 — 7j/7</span>
+          </li>
+        </ul>
+      </address>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year"></span> [Nom de votre entreprise]. Tous droits réservés.</p>
+        <p>Fait avec ❤️ par des artisans passionnés</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton scroll to top -->
+  <button class="scroll-top" id="scroll-top" aria-label="Retourner en haut de la page" title="Haut de page">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <polyline points="18 15 12 9 6 15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- ============================================================
+       MODALE — FORMULAIRE D'INTERVENTION D'URGENCE
+  ============================================================ -->
+  <div class="modal-overlay" id="urgency-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal" role="document">
+
+      <!-- En-tête modale -->
+      <div class="modal__header">
+        <div class="modal__header-left">
+          <span class="modal__badge" aria-hidden="true"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+          <div>
+            <h2 class="modal__title" id="modal-title">Intervention d'urgence</h2>
+            <p class="modal__subtitle">Remplissez ce formulaire — un technicien vous rappelle dans les <strong>5 minutes</strong></p>
+          </div>
+        </div>
+        <button class="modal__close" id="modal-close" aria-label="Fermer la modale d'urgence">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Bande de réassurance rapide -->
+      <ul class="modal__reassurance" role="list" aria-label="Garanties urgence">
+        <li>Rappel en 5 min</li>
+        <li>Disponible 24h/7j</li>
+        <li>Arrivée en 30 min</li>
+      </ul>
+
+      <!-- Formulaire d'urgence -->
+      <form class="urgency-form" id="urgency-form" novalidate aria-label="Formulaire d'intervention d'urgence">
+
+        <div class="urgency-form__grid">
+
+          <!-- Nom -->
+          <div class="form-group">
+            <label for="urg-nom" class="form-label">Nom complet <span class="required" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="urg-nom"
+              name="urg-nom"
+              class="form-input"
+              placeholder="Jean Dupont"
+              required
+              autocomplete="name"
+              aria-required="true"
+              aria-describedby="urg-nom-error"
+            />
+            <span class="form-error" id="urg-nom-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Téléphone -->
+          <div class="form-group">
+            <label for="urg-tel" class="form-label">Téléphone <span class="required" aria-hidden="true">*</span></label>
+            <input
+              type="tel"
+              id="urg-tel"
+              name="urg-tel"
+              class="form-input"
+              placeholder="06 00 00 00 00"
+              required
+              autocomplete="tel"
+              aria-required="true"
+              aria-describedby="urg-tel-error"
+            />
+            <span class="form-error" id="urg-tel-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Adresse -->
+          <div class="form-group form-group--full">
+            <label for="urg-adresse" class="form-label">Adresse d'intervention <span class="required" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="urg-adresse"
+              name="urg-adresse"
+              class="form-input"
+              placeholder="12 rue des Lilas, 75001 Paris"
+              required
+              autocomplete="street-address"
+              aria-required="true"
+              aria-describedby="urg-adresse-error"
+            />
+            <span class="form-error" id="urg-adresse-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Type d'urgence -->
+          <div class="form-group">
+            <label for="urg-type" class="form-label">Type d'urgence <span class="required" aria-hidden="true">*</span></label>
+            <select id="urg-type" name="urg-type" class="form-select" required aria-required="true">
+              <option value="">-- Sélectionnez --</option>
+              <option value="fuite-importante">Fuite d'eau importante</option>
+              <option value="canalisation-bouchee">Canalisation / WC bouché</option>
+              <option value="coupure-eau">Coupure d'eau</option>
+              <option value="chauffe-eau-panne">Chauffe-eau en panne</option>
+              <option value="inondation">Début d'inondation</option>
+              <option value="fuite-gaz-eau">Dégât des eaux</option>
+              <option value="autre">Autre urgence</option>
+            </select>
+          </div>
+
+          <!-- Niveau d'urgence -->
+          <div class="form-group">
+            <label class="form-label">Niveau d'urgence <span class="required" aria-hidden="true">*</span></label>
+            <div class="urgency-levels" role="radiogroup" aria-label="Choisissez le niveau d'urgence">
+              <label class="urgency-level urgency-level--low">
+                <input type="radio" name="urg-niveau" value="modere" required />
+                <span class="urgency-level__dot"></span>
+                <span>Modéré</span>
+              </label>
+              <label class="urgency-level urgency-level--medium">
+                <input type="radio" name="urg-niveau" value="urgent" />
+                <span class="urgency-level__dot"></span>
+                <span>Urgent</span>
+              </label>
+              <label class="urgency-level urgency-level--high">
+                <input type="radio" name="urg-niveau" value="critique" />
+                <span class="urgency-level__dot"></span>
+                <span>Critique</span>
+              </label>
+            </div>
+            <span class="form-error" id="urg-niveau-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Description -->
+          <div class="form-group form-group--full">
+            <label for="urg-desc" class="form-label">Décrivez le problème <span class="required" aria-hidden="true">*</span></label>
+            <textarea
+              id="urg-desc"
+              name="urg-desc"
+              class="form-textarea"
+              rows="3"
+              placeholder="Ex : Fuite au niveau du robinet de cuisine, l'eau coule en continu depuis 1h..."
+              required
+              aria-required="true"
+              aria-describedby="urg-desc-error"
+            ></textarea>
+            <span class="form-error" id="urg-desc-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label class="form-label form-label--checkbox">
+              <input type="checkbox" id="urg-rgpd" name="urg-rgpd" required aria-required="true" aria-describedby="urg-rgpd-error" />
+              <span>J'accepte que mes données soient utilisées pour mon rappel d'urgence. <a href="#" class="footer__link">Mentions légales</a>.</span>
+            </label>
+            <span class="form-error" id="urg-rgpd-error" role="alert" aria-live="polite"></span>
+          </div>
+
+        </div><!-- /.urgency-form__grid -->
+
+        <!-- Submit -->
+        <button type="submit" class="btn btn--orange btn--large btn--full urgency-form__submit" id="urg-submit" aria-label="Envoyer la demande d'intervention d'urgence">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+          </svg>
+          Envoyer ma demande d'urgence
+        </button>
+
+        <p class="urgency-form__disclaimer">
+          Données confidentielles · Aucun engagement
+        </p>
+
+        <!-- Succès -->
+        <div class="form-success urgency-success" id="urgency-success" role="status" aria-live="polite" aria-hidden="true">
+          <div class="urgency-success__top">
+            <div class="urgency-success__check" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div>
+              <strong>Demande envoyée !</strong>
+              <p>Un technicien vous rappelle <strong>dans les 5 minutes</strong>.</p>
+            </div>
+          </div>
+          <div class="urgency-success__ref" aria-live="polite">
+            Référence : <strong id="urgency-ref"></strong>
+          </div>
+          <a href="tel:+33600000000" class="btn btn--orange btn--large" style="margin-top:1rem; width:100%; justify-content:center;" aria-label="Appeler Votre Entreprise directement">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Appeler directement — 06 00 00 00 00
+          </a>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>

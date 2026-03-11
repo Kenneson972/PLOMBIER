@@ -1,0 +1,8 @@
+# robots.txt — Client Builder Karibloom
+# À adapter avec votre domaine en production
+
+User-agent: *
+Allow: /
+
+# Sitemap (remplacer par l'URL réelle après déploiement)
+Sitemap: https://votre-domaine.fr/sitemap.xml
